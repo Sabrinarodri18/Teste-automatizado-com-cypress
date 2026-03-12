@@ -20,5 +20,13 @@ module.exports = defineConfig({
 
       return config;
     },
+    video: true,
+    reporter: 'mochawesome',
+    reporterOptions: {    //traz as opções abaixo 
+      reportDir: 'cypress/results',  //diretorio onde fica os relatorios
+      overwrite: false,     //n vai sobrescrever
+      html: true,      //os relatorios vao ser gerados em html 
+      json: false,
+      timestamp: "mmddyyyy_HHMMss"}
   },
 });
